@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs (re-generated via npm run build:all)
+dist/
+dist-pwa/
+android-app/app/src/main/assets/www/index.html
+
+# Local packaging, SDK tools, backups & release archives
+.build-tools/
+backup_before_mobile_*/
+releases/
+野球FC-电脑版/
+*.apk
+*.apk.idsig
+*.zip
+promo/*.webm
+
+# Android Gradle & local config
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

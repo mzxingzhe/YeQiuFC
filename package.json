@@ -1,0 +1,23 @@
+{
+  "name": "campus-fifa",
+  "version": "1.0.0-b.1.0",
+  "releaseVersion": "b.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:all": "tsc --noEmit && vite build && node scripts/build-targets.mjs",
+    "serve:pwa": "node scripts/serve-pwa.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode-generator": "^2.0.4"
+  }
+}

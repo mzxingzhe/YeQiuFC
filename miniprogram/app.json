@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/game/game"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#f6fbf2",
+    "navigationBarTitleText": "野球FC",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6fbf2"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

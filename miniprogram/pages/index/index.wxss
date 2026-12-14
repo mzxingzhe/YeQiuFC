@@ -1,0 +1,105 @@
+.container {
+  min-height: 100vh;
+  padding: 36rpx 32rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 28rpx;
+}
+
+.hero-card,
+.config-card {
+  background: #ffffff;
+  border-radius: 40rpx;
+  padding: 40rpx 36rpx;
+  box-shadow: 0 2rpx 12rpx rgba(24, 29, 24, 0.06);
+}
+
+.hero-card {
+  background: #eaf2e7;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  background: #b1f2b8;
+  color: #002109;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.title {
+  margin-top: 20rpx;
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #181d18;
+}
+
+.subtitle {
+  margin-top: 12rpx;
+  font-size: 27rpx;
+  line-height: 1.6;
+  color: #424940;
+}
+
+.btn-primary {
+  margin-top: 32rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  border-radius: 999rpx;
+  background: #2d6a3c;
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #181d18;
+}
+
+.card-desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #424940;
+}
+
+.url-input {
+  margin-top: 20rpx;
+  height: 80rpx;
+  padding: 0 24rpx;
+  border-radius: 20rpx;
+  background: #f6fbf2;
+  border: 2rpx solid #c2c9bd;
+  font-size: 26rpx;
+  color: #181d18;
+}
+
+.btn-row {
+  margin-top: 20rpx;
+  display: flex;
+  gap: 16rpx;
+}
+
+.btn-tonal,
+.btn-outlined {
+  flex: 1;
+  height: 76rpx;
+  line-height: 76rpx;
+  border-radius: 999rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.btn-tonal {
+  background: #d4e8d1;
+  color: #0f1f11;
+}
+
+.btn-outlined {
+  background: transparent;
+  color: #2d6a3c;
+  border: 2rpx solid #c2c9bd;
+}

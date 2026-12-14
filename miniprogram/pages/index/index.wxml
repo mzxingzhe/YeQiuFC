@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="hero-card">
+    <view class="badge">十一人制 · 八人制</view>
+    <view class="title">野球FC</view>
+    <view class="subtitle">完整 1–30 能力分层、自建球队与局域网联机，支持横屏触屏操作。</view>
+    <button class="btn-primary" bindtap="enterGame">进入球场</button>
+  </view>
+
+  <view class="config-card">
+    <view class="card-title">游戏页托管地址</view>
+    <view class="card-desc">
+      将项目根目录的 dist-pwa 文件夹部署到任意 HTTPS 站点（如 GitHub Pages、Cloudflare Pages 或自有域名），并在微信公众平台配置业务域名后填入下方地址。
+    </view>
+    <input
+      class="url-input"
+      value="{{gameUrl}}"
+      placeholder="https://example.com/index.html"
+      bindinput="onUrlInput"
+    />
+    <view class="btn-row">
+      <button class="btn-tonal" bindtap="saveUrl">保存地址</button>
+      <button class="btn-outlined" bindtap="resetUrl">恢复默认</button>
+    </view>
+  </view>
+</view>
